@@ -1,0 +1,9 @@
+[package]
+name = "tea-timer"
+version = "0.1.0"
+edition = "2021"
+description = "A small terminal timer for steeping tea"
+
+[[bin]]
+name = "tea-timer"
+path = "main.rs"
