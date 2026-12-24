@@ -2,6 +2,8 @@
 
 A small Rust command-line timer for steeping tea. Heat the water first, pour it over the tea, then start the countdown.
 
+https://github.com/user-attachments/assets/6cad4ab3-3948-424f-8cc9-6a9cf3cfa2d9
+
 [Watch the 8 second promo](promo/promo.mp4)
 
 ![Tea Timer presets](screenshots/presets.png)
